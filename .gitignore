@@ -1,0 +1,16 @@
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+
+# Temporary files
+*.bak
+*.log

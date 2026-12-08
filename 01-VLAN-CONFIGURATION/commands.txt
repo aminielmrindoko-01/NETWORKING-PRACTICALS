@@ -1,0 +1,74 @@
+
+==================================================
+PROJECT: VLAN CONFIGURATION
+TOOL: Cisco Packet Tracer
+DEVICE: Cisco Catalyst 2960 Switch
+PRACTICAL: 01
+==================================================
+
+1. ENTER PRIVILEGED EXEC MODE
+-----------------------------
+enable
+
+2. ENTER GLOBAL CONFIGURATION MODE
+----------------------------------
+configure terminal
+
+3. CREATE VLAN 10 - ADMINISTRATION
+----------------------------------
+vlan 10
+name ADMIN
+exit
+
+4. CREATE VLAN 20 - ICT
+----------------------
+vlan 20
+name ICT
+exit
+
+5. CREATE VLAN 30 - STUDENTS
+----------------------------
+vlan 30
+name STUDENTS
+exit
+
+6. CONFIGURE ACCESS PORT Fa0/1
+------------------------------
+interface fastEthernet 0/1
+switchport mode access
+switchport access vlan 10
+exit
+
+7. CONFIGURE ACCESS PORT Fa0/2
+------------------------------
+interface fastEthernet 0/2
+switchport mode access
+switchport access vlan 20
+exit
+
+8. CONFIGURE ACCESS PORT Fa0/3
+------------------------------
+interface fastEthernet 0/3
+switchport mode access
+switchport access vlan 30
+exit
+
+9. EXIT CONFIGURATION MODE
+--------------------------
+end
+
+10. VERIFY VLAN CONFIGURATION
+-----------------------------
+show vlan brief
+
+==================================================
+EXPECTED PORT ASSIGNMENTS
+==================================================
+
+VLAN 10 - ADMIN     - Fa0/1
+VLAN 20 - ICT       - Fa0/2
+VLAN 30 - STUDENTS  - Fa0/3
+
+==================================================
+END OF PRACTICAL COMMANDS
+==================================================
